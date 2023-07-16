@@ -49,7 +49,7 @@ Durante esta fase, se enfoca en la capacitación del personal y la documentació
 
 Esta actividad consiste en la elaboracion de un manual de usuario, por ello se dasarrollaron las siguientes actividad:
 
-- Se realizo la creación de un manual de usuario para proporcionar instrucciones claras sobre cómo utilizar el sistema. _**(Actividad en Curso)**_
+- Se realizo la creación de un manual de usuario para proporcionar instrucciones claras sobre cómo utilizar el sistema. [Manual de Usuario ‐ Quality Beacon](https://github.com/a343013/ProjectQB/wiki/Manual-de-Usuario-%E2%80%90-Quality-Beacon)
 - Se agregaron capturas de pantalla y ejemplos para ayudar a los usuarios a comprender y utilizar correctamente las funcionalidades. _**(Actividad en Curso)**_
 
 ## Sesiones de capacitación para el personal de Beacon Support
