@@ -12,6 +12,11 @@ b) Vista: Es la interfaz de usuario con la que los usuarios interactúan. Aquí 
 
 c) Controlador: Se encarga de coordinar las interacciones entre el modelo y la vista. Recibe las solicitudes del usuario desde la vista, procesa los datos a través del modelo y luego presenta los resultados nuevamente en la vista.
 
+## Configuración del Sistema:
+a) La aplicación web está desarrollada utilizando el entorno de desarrollo integrado (IDE) PyCharm y el framework Django. La configuración del sistema incluye la configuración de la base de datos PostgreSQL, el enrutamiento de URLs y la configuración de seguridad y autenticación.
+b) Base de Datos: Se configura una base de datos PostgreSQL para almacenar la información de las evaluaciones, los agentes de soporte y los inspectores. Se han diseñado tablas y relaciones adecuadas según las entidades y atributos identificados previamente. Además, se han creado índices para mejorar el rendimiento de las consultas frecuentes.
+c) Enrutamiento de URLs: Django utiliza un sistema de enrutamiento para asociar URLS a vistas específicas en el controlador. Se configuran las URLs para acceder a las diferentes funcionalidades del sistema, como el registro de evaluaciones, la consulta de informes y la autenticación.
+
 ## Componentes del Sistema:
 a) Módulo de Registro:
 Descripción: Este componente permite a los usuarios registrar nuevas evaluaciones de agentes de soporte. Incluye funcionalidades para ingresar la información relevante, como interacción y puntaje obtenido.
@@ -36,6 +41,12 @@ Funcionalidades Principales:
 - Modificación de evaluaciones previamente registradas.
 - Validación de los cambios realizados para mantener la integridad de los datos.
 - Actualización de la base de datos utilizando el modelo correspondiente.
+
+## Integración de los Componentes:
+Los diferentes módulos o componentes del sistema se integran a través del framework Django, que proporciona una estructura organizada para el desarrollo web.
+a) Módulo de Registro: La vista correspondiente a la funcionalidad de registro de evaluaciones interactúa con el controlador, que procesa los datos enviados por el usuario y los almacena en la base de datos utilizando el modelo correspondiente.
+b) Módulo de Consulta: La vista de consulta de evaluaciones permite a los usuarios buscar y visualizar evaluaciones específicas. Cuando un usuario realiza una búsqueda, el controlador procesa la solicitud y utiliza el modelo para recuperar los datos relevantes de la base de datos, que luego se muestran en la vista.
+c) Módulo de Modificación: Cuando un usuario desea actualizar la información de una evaluación existente, la vista de modificación envía la solicitud al controlador. El controlador utiliza el modelo para modificar los datos en la base de datos según las indicaciones del usuario.
 
 ## Diagrama de Arquitectura:
 ![image](https://github.com/a343013/ProjectQB/assets/135076362/7b139518-b5a6-4e57-8bcd-edb442ec0833)
