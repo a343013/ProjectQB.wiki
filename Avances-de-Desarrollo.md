@@ -49,7 +49,7 @@ Durante esta fase, se enfoca en la capacitación del personal y la documentació
 
 Esta actividad consiste en la elaboracion de un manual de usuario, por ello se dasarrollaron las siguientes actividad:
 
-- Se realizo la creación de un manual de usuario para proporcionar instrucciones claras sobre cómo utilizar el sistema. [Manual de Usuario ‐ Quality Beacon](https://github.com/a343013/ProjectQB/wiki/Manual-de-Usuario-%E2%80%90-Quality-Beacon)
+- Se realizo la creación de un manual de usuario para proporcionar instrucciones claras sobre cómo utilizar el sistema: [Manual de Usuario ‐ Quality Beacon.](https://github.com/a343013/ProjectQB/wiki/Manual-de-Usuario-%E2%80%90-Quality-Beacon)
 - Se agregaron capturas de pantalla y ejemplos para ayudar a los usuarios a comprender y utilizar correctamente las funcionalidades. _**(Actividad en Curso)**_
 
 ## Sesiones de capacitación para el personal de Beacon Support
@@ -63,7 +63,7 @@ _Nota: Para complementar y poder cumplir con las actividades establecidas en el 
 ## Documentación del sistema y sus componentes
 
 - Se decidió que la documentación del sistema se realizaría a través de GitHub Wiki.
-- Se documento el sistema y sus componentes de manera exhaustiva. _**(Actividad en Curso)**_
+- Se documento el sistema y sus componentes de manera exhaustiva: [Documentación del Sistema y sus Componentes.](https://github.com/a343013/ProjectQB/wiki/Documentaci%C3%B3n-del-Sistema-y-sus-Componentes)
 - Se describió la arquitectura, la configuración y la integración de los diferentes módulos o componentes del sistema. _**(Actividad en Curso)**_
 
 # Actividades de mantenimiento y soporte (17/Jul/23 – 23/Jul/23)
