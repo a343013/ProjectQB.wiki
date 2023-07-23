@@ -66,21 +66,29 @@ _Nota: Para complementar y poder cumplir con las actividades establecidas en el 
 - Se documento el sistema y sus componentes de manera exhaustiva. _**(Actividad en Curso)**_
 - Se describió la arquitectura, la configuración y la integración de los diferentes módulos o componentes del sistema. _**(Actividad en Curso)**_
 
-# Actividades de mantenimiento y soporte (17/Jun/23 – 23/Jul/23)
+# Actividades de mantenimiento y soporte (17/Jul/23 – 23/Jul/23)
 
 Esta etapa se centra en el mantenimiento continuo y el soporte del sistema una vez que está en producción. Las siguientes actividades son parte de esta fase:
 
 ## Monitoreo y corrección de errores
-
-_**(Actividad Programada)**_
+Una vez que se implemento el despliegue de la aplicación se realizaron las siguientes acciones:
+* Se verifico que la plataforma funcionara correctamente.
+* Se analizaron las opciones disponibles para mejorar la experiencia de usuario. 
+* Se decidió implementar un panel superior para mejorar la navegación entre las distintas funcionalidades.
 
 ## Actualizaciones y mejoras del sistema
 
-_**(Actividad Programada)**_
+Se actualizo el sistema para poder implementar una barra en la parte superior que le permitiera a los usuarios navegar fácilmente entre las siguientes funcionalidades:
+* Registrar.
+* Consultar.
+* Modificar. 
 
 ## Soporte técnico para los usuarios
 
-_**(Actividad Programada)**_
+Se establecieron los siguientes puntos de soporte técnico:
+* [Manual de Usuario ‐ Quality Beacon](https://github.com/a343013/ProjectQB/wiki/Manual-de-Usuario-%E2%80%90-Quality-Beacon)
+* Email: [support@beaconsupport.com](mailto:support@beaconsupport.com)
+* Teléfono: +52-123-456-7890-1234
 
-## Diferencias entre lo programado y lo realizado
-Esta sección es para incluir los aspectos que pudieron llevarse acabo como se planearon y los que no pudieron cumplirse de acuerdo a los estipulado. 
+**_Nota: El número telefónico y el correo electrónico fueron creados con propósitos para la actividad, por lo tanto, no son números ni correos reales._**
+
