@@ -44,8 +44,6 @@ Instrucciones paso a paso para instalar el software en el sistema del usuario.
 
 El software no requiere instalación ya que el software se ejecuta en línea a través del navegador web. Para utilizarlo se debe acceder a la página de inicio del software Quality Beacon a través de tu navegador web preferido: [https://qualitybeacon.onrender.com/](https://qualitybeacon.onrender.com/)
 
-- Ingresa tus credenciales de inicio de sesión proporcionadas por el administrador del sistema.
-- Haz clic en el botón "Iniciar sesión" para acceder al sistema.
 - No se requiere una instalación adicional en el sistema del usuario, ya que el software se ejecuta en línea a través del navegador web.
 
 ## Interfaz de Usuario
@@ -71,42 +69,75 @@ La interfaz de usuario del software Quality Beacon ofrece las siguientes funcion
 
 ### Registro de Agentes
 Los agentes son usuarios que brindan el soporte al cliente y para evaluar su desempeño son sujetos para recibir evaluaciones. Para registrar un nuevo agente, sigue estos pasos:
-1. Inicia sesión en el sistema (consulte la sección "Acceso al Sistema" para obtener más información).
-2. En la página principal de la plataforma, ingresa al apartado de "Registrar".
-3. Selecciona el tipo de registro para "Agente".
-4. Completa el formulario de registro con la información requerida.
-5. Haz clic en el botón "Registrar Agente" para crear un nuevo agente en el sistema.
+1. En la página principal de la plataforma, ingresa al apartado de "Registrar".
+
+![image](https://github.com/a343013/ProjectQB/assets/135076362/f5cdde04-b13f-4809-8db2-7195492307a0)
+
+2. Selecciona el tipo de registro para "Agente".
+
+![image](https://github.com/a343013/ProjectQB/assets/135076362/e4de27dd-e210-45ea-b30b-061ab3214122)
+
+3. Completa el formulario de registro con la información requerida.
+
+4. Haz clic en el botón "Registrar Agente" para crear un nuevo agente en el sistema.
+
+![image](https://github.com/a343013/ProjectQB/assets/135076362/2326a068-8ba6-4aa2-a48c-b858795222b6)
 
 ### Registro de Inspectores
 Los inspectores son usuarios encargados de realizar las evaluaciones de desempeño sobre las interacciones de los agentes. Para registrar un nuevo inspector, sigue estos pasos:
-1. Inicia sesión en el sistema (consulte la sección "Acceso al Sistema" para obtener más información).
-2. En la página principal de la plataforma, ingresa al apartado de "Registrar".
-3. Selecciona el tipo de registro para "Inspector".
-4. Completa el formulario de registro con la información requerida.
-5. Haz clic en el botón "Registrar Inspector" para crear un nuevo inspector en el sistema.
+1. En la página principal de la plataforma, ingresa al apartado de "Registrar".
+
+![image](https://github.com/a343013/ProjectQB/assets/135076362/b6b8bc50-93d6-47dc-b848-24a594365ecc)
+
+2. Selecciona el tipo de registro para "Inspector".
+
+![image](https://github.com/a343013/ProjectQB/assets/135076362/9dcc55ea-9b0b-4608-9f2b-5314df74be18)
+
+3. Completa el formulario de registro con la información requerida.
+4. Haz clic en el botón "Registrar Inspector" para crear un nuevo inspector en el sistema.
+
+![image](https://github.com/a343013/ProjectQB/assets/135076362/76b061ec-a9e7-433a-b04c-5776a06398cd)
 
 ### Creación de Evaluaciones
 Una evaluación representa una revisión de calidad realizada por un inspector. Para crear una nueva evaluación, sigue estos pasos:
-1. Inicia sesión en el sistema (consulte la sección "Acceso al Sistema" para obtener más información).
-2. En la página principal de la plataforma, ingresa al apartado de "Registrar".
-3. Selecciona el tipo de registro para "Evaluación".
-4. Completa el formulario de evaluación con los detalles requeridos, como el nombre del evaluado, la fecha y las respuestas a las preguntas de calidad.
-5. Haz clic en el botón "Registrar Evaluación" para crear una nueva evaluación en el sistema.
+1. En la página principal de la plataforma, ingresa al apartado de "Registrar".
+
+![image](https://github.com/a343013/ProjectQB/assets/135076362/c8bea34e-329c-43b0-b5b6-80dd5325085c)
+
+2. Selecciona el tipo de registro para "Evaluación".
+
+![image](https://github.com/a343013/ProjectQB/assets/135076362/bc601e23-7726-4e58-98e5-05ff0d5e7ffc)
+
+3. Completa el formulario de evaluación con los detalles requeridos, como el nombre del evaluado, la fecha y las respuestas a las preguntas de calidad.
+4. Haz clic en el botón "Registrar Evaluación" para crear una nueva evaluación en el sistema.
+
+![image](https://github.com/a343013/ProjectQB/assets/135076362/432b0bb8-d492-40d5-ae3a-42ab4e7c53e8)
 
 ### Edición de Evaluaciones
-Si necesitas realizar cambios en una evaluación existente, sigue estos pasos:
-1. Inicia sesión en el sistema (consulte la sección "Acceso al Sistema" para obtener más información).
-2. En la página principal de la plataforma, ingresa al apartado de "Modificar".
-3. En el panel de navegación, selecciona la evaluación que deseas modificar haciendo clic en "Editar".
-4. Realiza los cambios necesarios en los campos correspondientes.
-5. Haz clic en el botón "Guardar cambios" para guardar los cambios realizados.
+Si necesitas realizar cambios, sigue estos pasos:
+1. En la página principal de la plataforma, ingresa al apartado de "Modificar".
+
+![image](https://github.com/a343013/ProjectQB/assets/135076362/3ef8dec2-5e1e-4aec-9831-d23c2a6fb024)
+
+2. En el panel de navegación, selecciona el agente, inspector o evaluación que deseas modificar haciendo clic en "Editar".
+
+![image](https://github.com/a343013/ProjectQB/assets/135076362/147b5015-831e-41e6-b248-36d20e2b41fe)
+
+3. Realiza los cambios necesarios en los campos correspondientes.
+4. Haz clic en el botón "Guardar cambios" para guardar los cambios realizados.
+
+![image](https://github.com/a343013/ProjectQB/assets/135076362/7441bf2b-773d-41e9-ac09-e95a34e3aa1f)
 
 ### Visualización de Evaluaciones
-Para ver las evaluaciones existentes, sigue estos pasos:
-1. Inicia sesión en el sistema (consulte la sección "Acceso al Sistema" para obtener más información).
-2. En la página principal de la plataforma, ingresa al apartado de "Consultar".
-3. En el panel de navegación, selecciona "Evaluaciones" y haz clic en "Consultar".
-4. Se mostrará una lista con las evaluaciones existentes.
+Para ver los agentes, inspectores o evaluaciones existentes, sigue estos pasos:
+1. En la página principal de la plataforma, ingresa al apartado de "Consultar".
+
+![image](https://github.com/a343013/ProjectQB/assets/135076362/e8d1d8fa-c7a8-4458-8fde-db71facbdfcd)
+
+2. En el panel de navegación, selecciona "Agentes", "Inspectores" o "Evaluaciones" y haz clic en "Consultar".
+3. Se mostrará una lista con los agentes, inspectores o evaluaciones existentes.
+
+![image](https://github.com/a343013/ProjectQB/assets/135076362/96f2620f-aa9e-44b2-91a1-65caa606c764)
 
 ## Solución de Problemas
 A continuación se presenta una lista de problemas comunes que podrías encontrar al utilizar el software Quality Beacon, junto con posibles soluciones:
